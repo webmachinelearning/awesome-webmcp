@@ -69,6 +69,7 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 - [CliDeck MCP — Network Evidence Workbench](https://mcp.clideck.com/demo) - Live, read-only, version-aware network knowledge demo exposing deterministic lookup, change review, snapshot analysis, upgrade guidance, and topology analysis through WebMCP tools ([source](https://github.com/SmartRoot7/clideck-mcp)).
 - [isainative.dev](https://isainative.dev/) - Audits public GitHub repositories for AI coding readiness and exposes both declarative and imperative WebMCP tools.
 - [AGENTS.md WebMCP playground](https://faf.one/webmcp) - Writes an AGENTS.md from a repo's `project.faf` and scores its context, in the browser. Three WebMCP tools via `document.modelContext`: `emit_agents_md` and `score_faf` (imperative, `readOnlyHint`) and `fill_6ws` (declarative form that returns YAML without navigating). No server process ([source](https://github.com/Wolfe-Jam/faf-one-svelte-new/tree/main/src/routes/webmcp)).
+- [Try WebMCP by MergeSafe](https://mergesafe.dev/try-webmcp/) - An interactive hotel booking playground exposing six imperative WebMCP tools, with an integrated Inspector, native and official polyfill support, shared application state, and human confirmation for simulated bookings and cancellations.
 
 ## Frameworks
 
