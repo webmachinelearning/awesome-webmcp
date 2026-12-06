@@ -136,6 +136,7 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 - [Simple Tools](https://simpletoolstack.com) - PDF, image, text, and more, with WebMCP. Home exposes `discover_tools`; each tool page registers its execute tool so agents and humans share one catalog.
 - [sms-florin](https://flo-voice1.com/esim) - WebMCP tools are registered on the live Stripe checkout flow (not a separate demo), so an agent browses plans and completes a real purchase through the same code path a human uses. [Integration source](https://github.com/flovoice53-tech/sms-florin-webmcp-demo)
 - [1 Million Emojis](https://chriswijnia.com/lab/emoji) - A shared 1,000 x 1,000 emoji canvas whose page registers WebMCP tools (`emoji_paint`, `emoji_latest`, `emoji_space`, `emoji_jev`), so an in-browser agent paints the same live canvas people paint, and Jev answers each stroke. ([Tool docs](https://chriswijnia.com/lab/emoji/webmcp))
+- [WordMeasure](https://wordmeasure.com/) - Free word and character counter that registers four read-only WebMCP tools on every page (`count_text`, `check_platform_limits`, `change_case`, `keyword_density`), so in-browser agents can count words, characters, sentences and reading time, or check a draft against X, LinkedIn, SMS and search limits. The same tools are a no-auth remote MCP server at `https://wordmeasure.com/mcp` ([docs](https://wordmeasure.com/ai/)).
 
 ## License
 
