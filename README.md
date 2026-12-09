@@ -53,6 +53,8 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 
 - 2026.02 [WebMCP: The Web Standard That Makes Every Website a Tool for Agents](https://www.arcade.dev/blog/web-mcp-alex-nahas-interview) by RL Nabors, based on Alex Nahas interview
 - 2026.09 [I added WebMCP to a live Stripe checkout in ~40 lines](https://dev.to/flovoice53tech/i-added-webmcp-to-a-live-stripe-checkout-in-40-lines-4ekk) by Florin Arsenie, on adding WebMCP to a product that already takes real money
+- 2026.10 [WebMCP: The Website Hands the Agent Its Tools](https://agentic.schule/en/blog/2026-10-webmcp) by Johannes Hoppe, an introduction for web developers: what WebMCP is, how it relates to MCP, what works today and where the catches are
+- 2026.10 [WebMCP in Angular: Tools from Providers and Signal Forms](https://agentic.schule/en/blog/2026-10-webmcp-angular) by Johannes Hoppe, on the experimental WebMCP support in Angular 22: tools as providers, lifetime bound to the injector, Signal Forms as tools
 
 ## Community
 
