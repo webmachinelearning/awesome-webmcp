@@ -137,6 +137,8 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 - [sms-florin](https://flo-voice1.com/esim) - WebMCP tools are registered on the live Stripe checkout flow (not a separate demo), so an agent browses plans and completes a real purchase through the same code path a human uses. [Integration source](https://github.com/flovoice53-tech/sms-florin-webmcp-demo)
 - [1 Million Emojis](https://chriswijnia.com/lab/emoji) - A shared 1,000 x 1,000 emoji canvas whose page registers WebMCP tools (`emoji_paint`, `emoji_latest`, `emoji_space`, `emoji_jev`), so an in-browser agent paints the same live canvas people paint, and Jev answers each stroke. ([Tool docs](https://chriswijnia.com/lab/emoji/webmcp))
 
+- [Health Vietnam](https://healthvietnam.com/en/tools/bmi) - Evidence-based multilingual health and medical library across 8 languages with 16 browser-private clinical calculators. Exposes declarative WebMCP tools on production forms (`calc_bmi_tdee` and other clinical calculators under `/en/tools`, `open_search_page`, `mobile_search_articles`, `subscribe_newsletter`, plus article evidence tools) alongside a public remote MCP server and OpenAPI 3.1 API. ([AI & Agent docs](https://healthvietnam.com/en/ai-agent))
+
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
