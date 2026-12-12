@@ -18,6 +18,7 @@
 - [WebMCP polyfill](https://github.com/webmachinelearning/webmcp-polyfill) by W3C community
 - [MCP-B open-source project](https://github.com/WebMCP-org) by Alex Nahas
 - [Run headless Chrome with the WebMCP flag enabled via Cloudflare](https://developers.cloudflare.com/browser-run/features/webmcp/)
+- [Diting](https://github.com/yinnho/diting) - Local information engine for AI agents, shipped as one Rust binary with built-in V8 and no Chromium. Native WebMCP is enabled by default, including `document.modelContext`, declarative HTML form tools, and the CDP `WebMCP` domain.
 
 ## The Origin Story
 
