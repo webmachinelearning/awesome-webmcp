@@ -120,6 +120,7 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 
 ## Websites
 
+- [ParlayAPI archive date check](https://jacobiusmakes.github.io/parlayapi-collections/archive-check/) - A browser form and a [read-only WebMCP tool](https://github.com/JacobiusMakes/parlayapi-collections/blob/main/docs/archive-check/coverage.js) share the same check for a game date. Both distinguish dates outside a sportsbook archive from dates inside its bounds that still need verification.
 - [WindowsForum](https://windowsforum.com/) - Windows community forum exposing 20+ read-only tools and confirmation-gated member actions via `document.modelContext` (Chrome and Edge origin trials), plus a declarative search form and a [`.well-known/webmcp.json`](https://windowsforum.com/.well-known/webmcp.json) discovery document
 - [Settled Estate](https://settledestate.com/webmcp/) - Public probate and estate-guidance search, dated comparisons of five reviewed will makers, and state executor-compensation calculators. Browser WebMCP tools update the same visible controls used manually, with source dates, price conditions and explicit unknowns. Financial inputs stay out of shared URLs.
 - [NaCzarter](https://naczarter.pl/en/developers/webmcp) - Registers WebMCP tools to search availability, quote a charter and book it; live in production under the Chrome 149 origin trial.
