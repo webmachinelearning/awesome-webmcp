@@ -43,10 +43,12 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 
 ## Articles
 
+- 2026.12 [Event Timing saw a 208 ms click. WebMCP left zero entries.](https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp/) by Aditya Reddy / Web Performance Calendar
 - 2026.02 [Google Chrome ships WebMCP in early preview, turning every website into a structured tool for AI agents](https://venturebeat.com/infrastructure/google-chrome-ships-webmcp-in-early-preview-turning-every-website-into-a) by Sam Witteveen / VentureBeat
 
 ## Benchmarks
 
+- [agent-interaction-timing](https://github.com/adityareddy-dev/agent-interaction-timing) - Cross-browser reproduction harness, tentative WPT suite, and compatibility matrix measuring Event Timing, Long Animation Frames, and `ontoolactivated` timing across human, automated DOM, and WebMCP tool calls.
 - [WindTunnel](https://github.com/nekuda-ai/WindTunnel) - Open-source benchmark comparing WebMCP with other browser-agent interfaces across task success, execution time, token usage, and cost.
 
 ## Blogs
