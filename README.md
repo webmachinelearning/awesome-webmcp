@@ -186,6 +186,8 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 - [Agio Digital](https://www.agiodigital.com/) - A live fund administration and digital asset services site. Every page registers seven WebMCP tools through `document.modelContext`: `search_site`, `list_services_products`, `read_page_markdown`, `read_faq`, `quote_ibc_bundle`, `read_gold_fund_latest` and `start_contact_flow`. All tools are read-only except `start_contact_flow`, which only opens a page and never submits a form ([agent guide](https://www.agiodigital.com/AGENTS.md)).
 - [BrickifyMe](https://www.brickifyme.com/) - Turns a photo of a person into a digital LEGO-style minifigure portrait. Every page registers four WebMCP tools through `document.modelContext`: `find_figure_ideas` (idea pages by profession, gift occasion or avatar platform), `get_pricing`, `check_my_credits` and `start_checkout`. The first three only read data. `start_checkout` opens Stripe Checkout, where the person confirms the payment.
 
+- [Health Vietnam](https://healthvietnam.com/en/tools/bmi) - Evidence-based multilingual health and medical library across 8 languages with 60 browser-private clinical calculators and 52 searchable health quizzes (`list_health_quizzes`). Exposes declarative WebMCP tools on production forms (`calc_bmi_tdee` and other clinical calculators under `/en/tools`, `open_search_page`, `mobile_search_articles`, `subscribe_newsletter`, plus article evidence tools) alongside a public remote MCP server and OpenAPI 3.1 API. ([AI & Agent docs](https://healthvietnam.com/en/ai-agent))
+
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
