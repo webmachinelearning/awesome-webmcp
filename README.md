@@ -143,6 +143,7 @@ Many thanks to our WebMCP pioneers, Alex Nahas and Jason McGhee, for sharing the
 - [WebMCP Extension](https://github.com/GoogleChromeLabs/webmcp-extension) *(by Google)* - Example agentic Chrome extension to test WebMCP.
 - [DeepDeck](https://github.com/jo32/DeepDeck) - MIT-licensed macOS desktop client based on DeepSeek Harness that discovers and calls website-provided WebMCP tools. Its Builder lets an agent explore a site, generate and verify tools, and save versioned source per site for reuse in the DeepDeck browser.
 - [WebMCP Explorer](https://github.com/CorsenAI/webmcp-explorer) *(by Corsen AI)* - A Chrome extension to discover, run and security-review the WebMCP tools a page registers, imperative and declarative, with Playwright test and SARIF report exports and an optional local MCP bridge that asks for approval before each call by default. Available on the [Chrome Web Store](https://chromewebstore.google.com/detail/webmcp-explorer/pccddgfopjiggjhhlgndlghimbdndjef); Apache-2.0.
+- [Browser for AI Agent (browser4agent)](https://github.com/mantou132/browser4agent) - Local MCP bridge and Chrome/Edge/Firefox extension connecting AI agents (Claude Code, Cursor, Codex) to your real logged-in browser; discovers native WebMCP tools and ships a community [page tools marketplace](https://github.com/mantou132/browser4agent-toolsets) (userscripts for AI agents) for sites without WebMCP.
 
 ## Tutorials
 
